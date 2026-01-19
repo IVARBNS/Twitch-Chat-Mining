@@ -1,0 +1,82 @@
+.charts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.chart-card {
+  background: #18181b;
+  border: 1px solid #2d2d35;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.chart-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #efeff1;
+  margin-bottom: 0.25rem;
+  text-align: center;
+}
+
+.chart-subtitle {
+  font-size: 0.8rem;
+  color: #adadb8;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+/* Custom tooltip styling */
+.custom-tooltip {
+  background: #18181b;
+  border: 1px solid #2d2d35;
+  border-radius: 6px;
+  padding: 10px 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.custom-tooltip .tooltip-label {
+  font-weight: 600;
+  color: #efeff1;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #2d2d35;
+  font-size: 0.9rem;
+}
+
+.custom-tooltip .tooltip-item {
+  margin: 4px 0;
+  font-size: 0.85rem;
+}
+
+.custom-tooltip .tooltip-item strong {
+  color: #efeff1;
+}
+
+.no-chart-data {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3rem;
+  color: #adadb8;
+  background: #18181b;
+  border: 1px solid #2d2d35;
+  border-radius: 8px;
+}
+
+/* Distribution only view for All Channels */
+.charts-container.distribution-only {
+  display: flex;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.charts-container.distribution-only .distribution-chart {
+  width: 100%;
+}
+
+.all-channels-chart {
+  margin-top: 1.5rem;
+}

@@ -1,0 +1,1592 @@
+{
+  "data": [
+    {
+      "id": "1336030",
+      "name": "cloakMlem",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336030/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336030/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336030/static/light/3.0"
+      },
+      "tier": "2000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "28944",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1338276",
+      "name": "cloakS",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1338276/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1338276/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1338276/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015590",
+      "name": "cloakGA",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015590/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015590/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015590/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1336047",
+      "name": "cloakSleeper",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336047/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336047/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336047/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1949424",
+      "name": "cloakBot",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1949424/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1949424/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1949424/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358570",
+      "name": "cloakEZ",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358570/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358570/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358570/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015615",
+      "name": "cloakLick",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015615/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015615/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015615/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1928621",
+      "name": "cloakCarry",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1928621/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1928621/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1928621/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_007bd57806c64bf2aa32913604063c76",
+      "name": "cloak20",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_007bd57806c64bf2aa32913604063c76/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_007bd57806c64bf2aa32913604063c76/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_007bd57806c64bf2aa32913604063c76/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1264064",
+      "name": "cloak1",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1264064/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1264064/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1264064/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1928615",
+      "name": "cloakGift",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1928615/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1928615/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1928615/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_015a48718cdf40c799b3b7b9d6984ea1",
+      "name": "cloakWall",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_015a48718cdf40c799b3b7b9d6984ea1/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_015a48718cdf40c799b3b7b9d6984ea1/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_015a48718cdf40c799b3b7b9d6984ea1/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1949418",
+      "name": "cloakRaid",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1949418/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1949418/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1949418/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1338284",
+      "name": "cloakLove",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1338284/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1338284/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1338284/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1336018",
+      "name": "cloakDono",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336018/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336018/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336018/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1338283",
+      "name": "cloakIQ",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1338283/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1338283/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1338283/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1949426",
+      "name": "cloakGun",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1949426/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1949426/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1949426/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1336043",
+      "name": "cloakPotato",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336043/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336043/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336043/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1142897",
+      "name": "cloakChoke",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1142897/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1142897/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1142897/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_1c4dde868a864ab290d312faaa830c6a",
+      "name": "cloakWith",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1c4dde868a864ab290d312faaa830c6a/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1c4dde868a864ab290d312faaa830c6a/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1c4dde868a864ab290d312faaa830c6a/static/light/3.0"
+      },
+      "tier": "",
+      "emote_type": "follower",
+      "emote_set_id": "9a2ea015-5203-4c79-910a-5cdf320b3594",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358543",
+      "name": "cloakRage",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358543/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358543/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358543/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1338286",
+      "name": "cloakSpicy",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1338286/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1338286/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1338286/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015598",
+      "name": "cloakBeer",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015598/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015598/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015598/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1952083",
+      "name": "cloakD",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1952083/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1952083/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1952083/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1264069",
+      "name": "cloak4",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1264069/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1264069/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1264069/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358528",
+      "name": "cloakDerp",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358528/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358528/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358528/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "197890",
+      "name": "cloakCreep",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/197890/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/197890/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/197890/static/light/3.0"
+      },
+      "tier": "3000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "28945",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358534",
+      "name": "cloakX",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358534/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358534/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358534/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358561",
+      "name": "cloakHmm",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358561/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358561/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358561/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1142899",
+      "name": "cloakLUL",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1142899/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1142899/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1142899/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "733260",
+      "name": "cloakPog",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/733260/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/733260/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/733260/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_5de3b6bdb3174cb1b84d1fecaed7938c",
+      "name": "cloakB",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5de3b6bdb3174cb1b84d1fecaed7938c/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5de3b6bdb3174cb1b84d1fecaed7938c/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5de3b6bdb3174cb1b84d1fecaed7938c/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "392539819",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1655889",
+      "name": "cloak07",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1655889/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1655889/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1655889/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015594",
+      "name": "cloakCrab",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015594/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015594/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015594/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1336045",
+      "name": "cloakREE",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336045/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336045/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336045/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_ebe30d3b103e494c85b02c6b1472e8cc",
+      "name": "cloakPrime",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ebe30d3b103e494c85b02c6b1472e8cc/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ebe30d3b103e494c85b02c6b1472e8cc/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ebe30d3b103e494c85b02c6b1472e8cc/static/light/3.0"
+      },
+      "tier": "",
+      "emote_type": "follower",
+      "emote_set_id": "9a2ea015-5203-4c79-910a-5cdf320b3594",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1760476",
+      "name": "cloakFeels",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1760476/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1760476/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1760476/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1338281",
+      "name": "cloakCry",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1338281/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1338281/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1338281/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_1dbfd87939a34d9aa7ed21338207725e",
+      "name": "cloakSub",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1dbfd87939a34d9aa7ed21338207725e/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1dbfd87939a34d9aa7ed21338207725e/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1dbfd87939a34d9aa7ed21338207725e/static/light/3.0"
+      },
+      "tier": "",
+      "emote_type": "follower",
+      "emote_set_id": "9a2ea015-5203-4c79-910a-5cdf320b3594",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1215360",
+      "name": "cloakTFUE",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1215360/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1215360/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1215360/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1949432",
+      "name": "cloakGg",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1949432/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1949432/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1949432/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358549",
+      "name": "cloakTrash",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358549/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358549/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358549/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358536",
+      "name": "cloakPop",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358536/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358536/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358536/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358584",
+      "name": "cloakSpook",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358584/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358584/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358584/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303677775",
+      "name": "cloakTurtle",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303677775/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303677775/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303677775/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_5da50a70bbf644bcb3bd5f913a33d5e4",
+      "name": "cloak60",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5da50a70bbf644bcb3bd5f913a33d5e4/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5da50a70bbf644bcb3bd5f913a33d5e4/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5da50a70bbf644bcb3bd5f913a33d5e4/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1928617",
+      "name": "cloakCheer",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1928617/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1928617/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1928617/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_8b44d5c5fa0345638469cb2a7ca98656",
+      "name": "cloakSip",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_8b44d5c5fa0345638469cb2a7ca98656/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_8b44d5c5fa0345638469cb2a7ca98656/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_8b44d5c5fa0345638469cb2a7ca98656/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1358567",
+      "name": "cloakStare",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1358567/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1358567/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1358567/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_14e6336d5d9b4c81be0b935bccb5a550",
+      "name": "cloakWiggle",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_14e6336d5d9b4c81be0b935bccb5a550/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_14e6336d5d9b4c81be0b935bccb5a550/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_14e6336d5d9b4c81be0b935bccb5a550/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "392539819",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1264066",
+      "name": "cloak2",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1264066/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1264066/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1264066/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1928622",
+      "name": "cloakSmile",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1928622/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1928622/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1928622/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015596",
+      "name": "cloakRip",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015596/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015596/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015596/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1949413",
+      "name": "cloakBless",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1949413/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1949413/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1949413/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_3ba95773b04b473381e4a41fd22f7536",
+      "name": "cloakSpin",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3ba95773b04b473381e4a41fd22f7536/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3ba95773b04b473381e4a41fd22f7536/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3ba95773b04b473381e4a41fd22f7536/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "392539819",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1336055",
+      "name": "cloakToxic",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336055/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336055/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336055/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1336037",
+      "name": "cloakWow",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1336037/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1336037/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1336037/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_fbd96b120e5246b0bec587f460764836",
+      "name": "cloakWICKED",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_fbd96b120e5246b0bec587f460764836/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_fbd96b120e5246b0bec587f460764836/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_fbd96b120e5246b0bec587f460764836/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015588",
+      "name": "cloakFlex",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015588/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015588/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015588/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "842812",
+      "name": "cloakHYPERS",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/842812/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/842812/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/842812/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015608",
+      "name": "cloakWave",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015608/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015608/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015608/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "2015603",
+      "name": "cloakSpit",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/2015603/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/2015603/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/2015603/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1264068",
+      "name": "cloak3",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1264068/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1264068/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1264068/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1338280",
+      "name": "cloakMeh",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1338280/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1338280/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1338280/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "687278",
+      "name": "cloakW",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/687278/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/687278/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/687278/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "1928619",
+      "name": "cloakLurk",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/1928619/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/1928619/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/1928619/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "19442",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    }
+  ],
+  "template": "https://static-cdn.jtvnw.net/emoticons/v2/{{id}}/{{format}}/{{theme_mode}}/{{scale}}"
+}

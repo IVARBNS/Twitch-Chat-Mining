@@ -1,0 +1,1690 @@
+{
+  "data": [
+    {
+      "id": "308011373",
+      "name": "symfEZ",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011373/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011373/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011373/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324737",
+      "name": "symfWeird",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324737/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324737/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324737/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303340770",
+      "name": "symfKing",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303340770/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303340770/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303340770/static/light/3.0"
+      },
+      "tier": "3000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "25951",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_1338aadf2ab243efaaa9ef13f3b51cd8",
+      "name": "symfPet",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1338aadf2ab243efaaa9ef13f3b51cd8/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1338aadf2ab243efaaa9ef13f3b51cd8/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_1338aadf2ab243efaaa9ef13f3b51cd8/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "438145102",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011390",
+      "name": "symfW",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011390/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011390/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011390/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "300823211",
+      "name": "symfLegs",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/300823211/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/300823211/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/300823211/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303367680",
+      "name": "symfAD",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303367680/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303367680/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303367680/static/light/3.0"
+      },
+      "tier": "3000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "25951",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307156479",
+      "name": "symfBlast1",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307156479/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307156479/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307156479/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306505552",
+      "name": "symfLost",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306505552/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306505552/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306505552/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_af0d7f9fed9f4792b4b0b60dbff1d162",
+      "name": "symfWOW",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_af0d7f9fed9f4792b4b0b60dbff1d162/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_af0d7f9fed9f4792b4b0b60dbff1d162/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_af0d7f9fed9f4792b4b0b60dbff1d162/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306505403",
+      "name": "symfSad",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306505403/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306505403/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306505403/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_d603daff008b4317831b77c4973e5d7c",
+      "name": "symfOK",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_d603daff008b4317831b77c4973e5d7c/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_d603daff008b4317831b77c4973e5d7c/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_d603daff008b4317831b77c4973e5d7c/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307650568",
+      "name": "symfKnife",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307650568/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307650568/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307650568/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324733",
+      "name": "symfSmall",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324733/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324733/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324733/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303531149",
+      "name": "symfHood",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303531149/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303531149/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303531149/static/light/3.0"
+      },
+      "tier": "2000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "25950",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011380",
+      "name": "symfSheesh",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011380/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011380/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011380/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011375",
+      "name": "symfGRR",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011375/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011375/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011375/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011382",
+      "name": "symfShrug",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011382/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011382/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011382/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306505642",
+      "name": "symfPout",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306505642/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306505642/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306505642/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307650572",
+      "name": "symfLick",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307650572/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307650572/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307650572/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "305047363",
+      "name": "symfYikes",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/305047363/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/305047363/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/305047363/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_5f3aba05c5e948eba6e34b14af8079c4",
+      "name": "symfSip",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5f3aba05c5e948eba6e34b14af8079c4/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5f3aba05c5e948eba6e34b14af8079c4/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_5f3aba05c5e948eba6e34b14af8079c4/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011377",
+      "name": "symfRich",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011377/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011377/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011377/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_15f4c175ee0d4b6c81683d7ca9f82bc1",
+      "name": "symfCozy",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_15f4c175ee0d4b6c81683d7ca9f82bc1/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_15f4c175ee0d4b6c81683d7ca9f82bc1/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_15f4c175ee0d4b6c81683d7ca9f82bc1/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_ae4bbdfeda024382b659946baee080db",
+      "name": "symfSturdy",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ae4bbdfeda024382b659946baee080db/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ae4bbdfeda024382b659946baee080db/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ae4bbdfeda024382b659946baee080db/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "438145102",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303405606",
+      "name": "symfBusiness",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303405606/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303405606/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303405606/static/light/3.0"
+      },
+      "tier": "2000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "25950",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011386",
+      "name": "symfThink",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011386/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011386/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011386/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011368",
+      "name": "symfDab",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011368/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011368/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011368/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_ba81f1db50b441eabdab4a69843133bc",
+      "name": "symfWK",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ba81f1db50b441eabdab4a69843133bc/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ba81f1db50b441eabdab4a69843133bc/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_ba81f1db50b441eabdab4a69843133bc/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303340773",
+      "name": "symfPrince",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303340773/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303340773/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303340773/static/light/3.0"
+      },
+      "tier": "2000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "25950",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303405601",
+      "name": "symfSellout",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303405601/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303405601/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303405601/static/light/3.0"
+      },
+      "tier": "3000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "25951",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303301565",
+      "name": "symfFlex",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303301565/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303301565/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303301565/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_b95af1ec22f845fc98535230e368de18",
+      "name": "symfWiggle",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_b95af1ec22f845fc98535230e368de18/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_b95af1ec22f845fc98535230e368de18/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_b95af1ec22f845fc98535230e368de18/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "438145102",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562336",
+      "name": "symfRage",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562336/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562336/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562336/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562202",
+      "name": "symfFine",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562202/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562202/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562202/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562355",
+      "name": "symfPeek",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562355/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562355/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562355/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_86dce452da154fbe9908aeac220a8ed6",
+      "name": "symfClap",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_86dce452da154fbe9908aeac220a8ed6/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_86dce452da154fbe9908aeac220a8ed6/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_86dce452da154fbe9908aeac220a8ed6/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "438145102",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307156482",
+      "name": "symfBlast2",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307156482/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307156482/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307156482/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307156469",
+      "name": "symfL",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307156469/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307156469/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307156469/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306505634",
+      "name": "symfShy",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306505634/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306505634/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306505634/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "304310797",
+      "name": "symfN",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/304310797/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/304310797/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/304310797/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303444043",
+      "name": "symfRat",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303444043/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303444043/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303444043/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "308011376",
+      "name": "symfJAM",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/308011376/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/308011376/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/308011376/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324660",
+      "name": "symfStop",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324660/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324660/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324660/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303493448",
+      "name": "symfCode",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303493448/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303493448/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303493448/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_042fab4451294fb0b8e8d9efcd69c692",
+      "name": "symfHi",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_042fab4451294fb0b8e8d9efcd69c692/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_042fab4451294fb0b8e8d9efcd69c692/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_042fab4451294fb0b8e8d9efcd69c692/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562181",
+      "name": "symfNotes",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562181/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562181/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562181/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324689",
+      "name": "symfM",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324689/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324689/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324689/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_3bfb584ace3043c0ba2ed9a4095f73c0",
+      "name": "symfHypers",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3bfb584ace3043c0ba2ed9a4095f73c0/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3bfb584ace3043c0ba2ed9a4095f73c0/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3bfb584ace3043c0ba2ed9a4095f73c0/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324696",
+      "name": "symfPray",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324696/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324696/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324696/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307650575",
+      "name": "symfPop",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307650575/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307650575/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307650575/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_3ce8a460d0224efaaa37b2b78558d9bb",
+      "name": "symfD",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3ce8a460d0224efaaa37b2b78558d9bb/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3ce8a460d0224efaaa37b2b78558d9bb/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3ce8a460d0224efaaa37b2b78558d9bb/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "438145102",
+      "format": [
+        "static",
+        "animated"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562332",
+      "name": "symfPrime",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562332/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562332/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562332/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_3b98ae7322d04b8ba4c808743c3566b1",
+      "name": "symfYeehaw",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3b98ae7322d04b8ba4c808743c3566b1/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3b98ae7322d04b8ba4c808743c3566b1/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_3b98ae7322d04b8ba4c808743c3566b1/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307650561",
+      "name": "symfFall",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307650561/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307650561/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307650561/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306505704",
+      "name": "symfBaby",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306505704/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306505704/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306505704/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324678",
+      "name": "symfC",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324678/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324678/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324678/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_40585e0e9ec247179654a44de763cc2c",
+      "name": "symfHug",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_40585e0e9ec247179654a44de763cc2c/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_40585e0e9ec247179654a44de763cc2c/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_40585e0e9ec247179654a44de763cc2c/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306324636",
+      "name": "symfHappy",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306324636/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306324636/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306324636/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_e06d0751df53409486d3ab55886b6f46",
+      "name": "symfWall",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_e06d0751df53409486d3ab55886b6f46/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_e06d0751df53409486d3ab55886b6f46/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_e06d0751df53409486d3ab55886b6f46/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303380890",
+      "name": "symfBits",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303380890/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303380890/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303380890/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562186",
+      "name": "symfChill",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562186/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562186/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562186/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "303237348",
+      "name": "symfLaser",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/303237348/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/303237348/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/303237348/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_8648d2fc9dc943c48ec704b46a7fcf31",
+      "name": "symfDank",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_8648d2fc9dc943c48ec704b46a7fcf31/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_8648d2fc9dc943c48ec704b46a7fcf31/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_8648d2fc9dc943c48ec704b46a7fcf31/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307156462",
+      "name": "symfClown",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307156462/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307156462/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307156462/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "307650554",
+      "name": "symf7",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/307650554/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/307650554/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/307650554/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "emotesv2_bd1910334b0e4ff590bee6aa4f2785b6",
+      "name": "symfMeow",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_bd1910334b0e4ff590bee6aa4f2785b6/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_bd1910334b0e4ff590bee6aa4f2785b6/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/emotesv2_bd1910334b0e4ff590bee6aa4f2785b6/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562338",
+      "name": "symfGift",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562338/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562338/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562338/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306562343",
+      "name": "symfKiss",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306562343/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306562343/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306562343/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "id": "306705233",
+      "name": "symfWicked",
+      "images": {
+        "url_1x": "https://static-cdn.jtvnw.net/emoticons/v2/306705233/static/light/1.0",
+        "url_2x": "https://static-cdn.jtvnw.net/emoticons/v2/306705233/static/light/2.0",
+        "url_4x": "https://static-cdn.jtvnw.net/emoticons/v2/306705233/static/light/3.0"
+      },
+      "tier": "1000",
+      "emote_type": "subscriptions",
+      "emote_set_id": "21488",
+      "format": [
+        "static"
+      ],
+      "scale": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "theme_mode": [
+        "light",
+        "dark"
+      ]
+    }
+  ],
+  "template": "https://static-cdn.jtvnw.net/emoticons/v2/{{id}}/{{format}}/{{theme_mode}}/{{scale}}"
+}

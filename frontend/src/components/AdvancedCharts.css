@@ -1,0 +1,167 @@
+.advanced-charts-container {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #2d2d35;
+}
+
+.advanced-charts-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #efeff1;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.advanced-charts-title::before {
+  content: '📊';
+}
+
+.advanced-charts-loading {
+  text-align: center;
+  padding: 3rem;
+  color: #adadb8;
+}
+
+.advanced-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+}
+
+.advanced-chart-card {
+  background: linear-gradient(145deg, #1f1f23, #18181b);
+  border: 1px solid #2d2d35;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.advanced-chart-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #efeff1;
+  margin: 0 0 0.5rem 0;
+}
+
+.chart-subtitle {
+  font-size: 0.75rem;
+  color: #6b6b76;
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #2d2d35;
+  font-style: italic;
+}
+
+.advanced-chart-card .no-data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #6b6b76;
+  font-style: italic;
+}
+
+/* Gauge Styles */
+.gauge-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.gauge-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.gauge-svg {
+  width: 200px;
+  height: 120px;
+}
+
+.gauge-value-text {
+  font-size: 2rem;
+  font-weight: 700;
+  fill: #efeff1;
+}
+
+.gauge-label-text {
+  font-size: 0.7rem;
+  fill: #adadb8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.gauge-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 180px;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #6b6b76;
+}
+
+.gauge-stats {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #adadb8;
+}
+
+.gauge-distribution {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.gauge-distribution .positive {
+  color: #00d4aa;
+}
+
+.gauge-distribution .neutral {
+  color: #ffd93d;
+}
+
+.gauge-distribution .negative {
+  color: #ff4444;
+}
+
+/* Toxicity Card */
+.toxicity-total {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #adadb8;
+  margin-top: 0.5rem;
+}
+
+/* Volume Card */
+.volume-card {
+  grid-column: span 1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .advanced-charts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .scatter-card,
+  .volume-card {
+    grid-column: span 1;
+  }
+}
+
+/* Recharts customization */
+.recharts-legend-item-text {
+  color: #adadb8 !important;
+}
+
+.recharts-default-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
