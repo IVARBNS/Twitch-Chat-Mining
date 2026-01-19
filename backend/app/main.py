@@ -27,7 +27,6 @@ logger = logging.getLogger(__name__)
 # Global instances
 nlp_processor = None
 twitch_client = None
-background_task = None
 connection_status = {
     "is_connected": False,
     "channels": [],

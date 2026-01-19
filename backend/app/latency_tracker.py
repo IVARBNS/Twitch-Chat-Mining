@@ -10,7 +10,7 @@ import logging
 import json
 import statistics
 from collections import deque
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, asdict
 from typing import Dict, List, Optional
 from datetime import datetime
 from pathlib import Path

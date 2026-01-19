@@ -1,6 +1,5 @@
 from fastapi import WebSocket
 from typing import List, Dict
-import json
 import logging
 
 logger = logging.getLogger(__name__)
